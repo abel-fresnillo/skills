@@ -1,0 +1,53 @@
+# Skills fork
+
+## Destination
+
+A complete, working set of 22 custom Claude Code skills in this repo (`skills/engineering/`, `skills/productivity/`) — a personal fork of Matt Pocock's `mattpocock-skills` plugin (the 22 skills listed in its `plugin.json`). Same workflow philosophy (grilling → domain modeling → spec → tickets → implement, plus review/maintenance and meta skills), adapted to this repo's own tracker and renamed per the mapping below. The map is done when every skill in the list has a resolved ticket and a written `SKILL.md` in this repo.
+
+## Notes
+
+- **Domain**: meta/tooling — we are building Claude Code skills, not application code. Consult `writing-great-skills` (source: `/Users/abel/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.2.0/skills/productivity/writing-great-skills/SKILL.md`) before writing any skill file.
+- **Reference source**: for every ticket, read the original skill's `SKILL.md` (and its `references/` if present) under `/Users/abel/.claude/plugins/cache/claude-plugins-official/mattpocock-skills/1.2.0/skills/{engineering,productivity}/<original-name>/` before drafting the fork.
+- **Fidelity**: same philosophy, adapted to my own setup — not a light rebrand, not a deep redesign. Keep the mechanics (grilling loop, ticket types, HITL/AFK split, etc.) but rewrite tracker plumbing, examples, and any Matt-specific branding/links around this repo.
+- **Tracker**: this repo has no external tracker configured, so every fork that talks to "the issue tracker" (to-tickets, triage, code-review, setup-skills, pathfinder) should default to the same local-markdown convention this map itself uses (`.scratch/<feature>/...`), until/unless a real tracker is set up later.
+- **Layout**: mirrors Matt's categories — `skills/engineering/<name>/SKILL.md`, `skills/productivity/<name>/SKILL.md`.
+- **Scope**: exactly the 22 skills below. Nothing added, nothing dropped (confirmed 2026-08-02).
+- **Execution override**: this map does NOT follow wayfinder's default "plan, don't do." Each ticket, once its shape is decided, also writes the resulting `SKILL.md` (and any reference files it needs) into this repo. The map tracks both the decision and the build.
+- **Rename map** (original → this fork):
+  - to-spec → to-spec
+  - to-tickets → to-tickets
+  - implement → implement
+  - tdd → tdd
+  - research → investigate
+  - prototype → prototype
+  - grilling → question
+  - domain-modeling → domain-modeling
+  - codebase-design → codebase-design
+  - diagnosing-bugs → diagnosing-bugs
+  - improve-codebase-architecture → improve-architecture
+  - triage → triage
+  - resolving-merge-conflicts → resolving-merge-conflicts
+  - code-review → code-review
+  - setup-matt-pocock-skills → setup-skills
+  - wayfinder → pathfinder
+  - ask-matt → ask-me
+  - writing-great-skills → writing-great-skills
+  - grill-me → interview-me
+  - grill-with-docs → interview-me-with-docs
+  - handoff → handoff
+  - teach → teach
+- Everywhere a forked skill's body references another forked skill by name (e.g. "invokes `/grilling`"), rewrite the reference to the new name (e.g. "invokes `/question`").
+
+## Decisions so far
+
+- [Chart the map](map.md) — scope = engineering + productivity (22 skills), same philosophy adapted to own setup, local-markdown tracker, mirror category layout, full rename map above, ask-me rewritten (not dropped) as personal router, keep all 22, no additions for now.
+- [Ticket 01 — setup-skills](issues/01-setup-skills.md) — built `skills/engineering/setup-skills/SKILL.md` (+ `issue-tracker-{local,github,gitlab}.md`, `triage-labels.md`, `domain.md`). Kept all four tracker options (not local-only) since the skill runs per-repo and a GitHub/GitLab remote alone doesn't imply that's where issues live; sharpened the default to check for existing open issues on the remote, not just the remote's presence. Kept CONTEXT.md/ADR layout, triage label defaults, and the explore→present→confirm→write HITL flow unchanged from the original. Renamed in-body skill references (wayfinder→pathfinder, including `pathfinder:map`/`pathfinder:<type>` labels) but left the wayfinder ticket-type vocabulary (`research`/`prototype`/`grilling`/`task`) alone — that's ticket 21's call, not this one's.
+
+## Not yet specified
+
+- Whether any brand-new skills (not in Matt's original 22) get added later — explicitly deferred, not ruled out.
+- Whether a real external tracker (GitHub/GitLab Issues) replaces local-markdown later, and what that migration looks like for the forked ticket-based skills.
+
+## Out of scope
+
+- Matt Pocock's unpublished skills — everything under `skills/deprecated/`, `skills/in-progress/`, `skills/misc/`, `skills/personal/` in his source repo (not listed in `mattpocock-skills`' `plugin.json`, so never installed/available anyway). Scope is the 22 published skills only.
