@@ -27,4 +27,6 @@ The two branches produce very different artifacts — getting this wrong wastes 
 
    Leave a context pointer where the question came from — a ticket file path, not an issue URL. Name the branch and state the verdict in the commit message that lands the validated decision, and tell the user directly. If the question came from a `pathfinder` ticket (`Type: prototype`, at `.scratch/<effort>/issues/<NN>-<slug>.md`), that's what `pathfinder` needs to resolve it against this repo's tracker convention — append the verdict and branch name under `## Answer`, set `Status: resolved`, carry the pointer into the map's Decisions-so-far. Resolving the ticket itself is `pathfinder`'s job, not this skill's — a prototype run standalone, with no ticket, has nothing to resolve.
 
+   If the question came from a `/handoff` doc instead of a ticket, the context pointer is that doc's path — and the verdict belongs in the return `/handoff` you write next, not in any tracker file.
+
    Either way, main keeps only the validated decision; the branch is what makes the prototype a citable source for the question it settled.

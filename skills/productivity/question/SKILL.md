@@ -1,6 +1,6 @@
 ---
 name: question
-description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, is torn between options, or says "grill me" / "quiz me" / "interrogate this plan."
+description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, is torn between options, or says "grill me" / "quiz me" / "interrogate this plan." If a codebase with `CONTEXT.md`/ADRs is in scope, prefer `/interview-me-with-docs` instead — same interrogation, but it persists what it learns.
 ---
 
 Interview me relentlessly about every aspect of this until we reach a shared understanding. Walk down each branch of the decision tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.

@@ -14,7 +14,7 @@ A **flow** is a path through the skills. Most paths run along one **main flow**,
 
 The route most work travels. You have an idea and want it built.
 
-1. **`/interview-me-with-docs`** — sharpen the idea by interview. Start here when you **have a codebase**: it's stateful, retaining what it learns in `CONTEXT.md` and ADRs. (No codebase? Use `/interview-me` — see Standalone. Both run the same `/question` primitive; `interview-me-with-docs` is the one that leaves a paper trail.)
+1. **`/interview-me-with-docs`** — sharpen the idea by interview. Start here by default: it's stateful, retaining what it learns in `CONTEXT.md` and ADRs. (Want a quick, throwaway grill instead — nothing persisted, or no codebase to persist into? Use `/interview-me` — see Standalone. Both run the same `/question` primitive; `interview-me-with-docs` is the one that leaves a paper trail.)
 2. **Branch — can you settle every question in conversation?** If a question needs a runnable answer (state, business logic, a UI you have to see), detour through a prototype, bridged by **`/handoff`** in both directions (see Crossing sessions):
    - **`/handoff`** out, then open a fresh session against that file,
    - **`/prototype`** to answer the question with throwaway code,
@@ -73,11 +73,10 @@ Two model-invoked references that run *beneath* the other skills — each the si
 
 Off the main flow entirely.
 
-- **`/interview-me`** — the same relentless interview as `/interview-me-with-docs`, but for when you have **no codebase**. Stateless: it saves nothing locally, builds no `CONTEXT.md`. Reach for it to sharpen any plan or design that doesn't live in a repo.
+- **`/interview-me`** — the same relentless interview as `/interview-me-with-docs`, but stateless: nothing persists to `CONTEXT.md` or an ADR. Reach for it for a quick, throwaway grill you don't want seeding the glossary — or when there's no codebase to persist into at all.
 - **`/prototype`** — a small, throwaway program that answers one design question: does this state model feel right, or what should this UI look like. Throwaway from day one — keep the answer, delete the code. It's the detour in step 2 of the main flow, but reach for it any time a design question is hard to settle on paper.
 - **`/investigate`** — delegate reading legwork to a **background agent**: it confirms a question against **primary sources** (docs, specs, API references), then leaves a cited Markdown file in the repo. Keep working while it reads. The file it produces is something to take *into* the main flow at `/interview-me-with-docs` — it feeds the thinking, it doesn't replace it. (See On-ramps above for how this differs from `/diagnosing-bugs`.)
 - **`/resolving-merge-conflicts`** — an in-progress merge or rebase has conflicts. Resolves them from primary sources per hunk; never bails out with `--abort`.
-- **`/teach`** — learn a concept over multiple sessions, using the current directory as a stateful workspace.
 - **`/writing-great-skills`** — reference for writing and editing skills well.
 
 ## Precondition

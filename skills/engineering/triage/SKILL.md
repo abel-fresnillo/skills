@@ -48,6 +48,8 @@ State transitions: an unlabeled issue normally goes to `needs-triage` first; fro
 
 This repo's local-markdown tracker (`.scratch/<feature-slug>/issues/`) also holds files that `/to-tickets` and `/pathfinder` write — tracer-bullet implementation tickets and wayfinding tickets. Both arrive already scoped and carry their own status vocabulary, not the triage roles above: a `/to-tickets` ticket is stamped `Status: ready-for-agent` at birth, and a `/pathfinder` ticket carries `Status: claimed`/`resolved` alongside a `Type:` line. Neither is a raw, unevaluated report from a reporter. Discovery below only covers files that are unlabeled or carry one of the five triage state roles — `/to-tickets` and `/pathfinder` tickets never do.
 
+Each feature's `.scratch/<feature-slug>/spec.md` lives outside `issues/` but carries the same triage vocabulary — `/to-spec` stamps it `Status: ready-for-agent` at birth. It's out of scope for the three discovery buckets below (never unlabeled or `needs-triage`), but include it when the maintainer asks what's ready for agents to pick up.
+
 ## Invocation
 
 The maintainer invokes `/triage` and describes what they want in natural language. Interpret the request and act. Examples:
