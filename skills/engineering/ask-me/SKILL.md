@@ -1,6 +1,6 @@
 ---
 name: ask-me
-description: Ask which skill or flow fits your situation. A personal router over the 21 other skills in this repo.
+description: Ask which skill or flow fits your situation. A personal router over the 20 other skills in this repo.
 disable-model-invocation: true
 ---
 

@@ -25,7 +25,7 @@ Use these terms exactly — don't substitute "component," "service," "API," or "
 
 **Leverage** — what callers get from depth: more capability per unit of interface they learn. One implementation pays back across N call sites and M tests.
 
-**Locality** — what maintainers get from depth: change, bugs, knowledge, and verification concentrate in one place rather than spreading across callers. Fix once, fixed everywhere.
+**Locality** — what maintainers get from depth: change, bugs, knowledge, and verification concentrate in one place rather than spreading across callers. Fix once, fixed everywhere. Locality is also what makes a module **AI-navigable**: an agent exploring the codebase reads one file to understand a deep module's behaviour, instead of tracing coupling across several shallow ones.
 
 ## Deep vs shallow
 
