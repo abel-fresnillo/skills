@@ -1,12 +1,12 @@
 ---
-name: ask-me
+name: skill-help
 description: Ask which skill or flow fits your situation. A personal router over the 20 other skills in this repo.
 disable-model-invocation: true
 ---
 
-# Ask Me
+# Skill Help
 
-You don't remember every skill, so ask.
+You don't remember every skill, so ask. This router covers the skills in this repo, under their fork names.
 
 A **flow** is a path through the skills. Most paths run along one **main flow**, and two **on-ramps** merge onto it. Everything else is standalone, or a vocabulary layer that runs underneath.
 
@@ -45,7 +45,7 @@ A starting situation that generates work, then merges onto the main flow.
 
 - **A huge, foggy effort — a greenfield project or a huge feature build, too big for one session** → **`/pathfinder`**, the most cognitively demanding flow here. When the way from here to the destination isn't visible yet, it charts a **shared map** of **decision tickets** and resolves them one at a time — producing **decisions, not deliverables** — until the fog is pushed back and the way is clear. Where **`/interview-me-with-docs`** sharpens an idea you can hold in one session, `/pathfinder` is for the idea you can't — and it's slower and denser, so save it for exactly that, never a well-scoped feature.
 
-  When the map clears, **it hands off, it doesn't build**: merge onto the main flow at **`/to-spec`**, which collapses the map's linked decisions into a buildable plan, then `/to-tickets` and `/implement` as usual. Looping the map straight into `/implement` skips that collapse and throws the linked detail away — go straight to `/implement` only when the effort turned out genuinely small.
+  When the map clears, **it hands off, it doesn't build**. The suggested next step is to merge onto the main flow at **`/to-spec`** (`/pathfinder` itself doesn't invoke it), which collapses the map's linked decisions into a buildable plan, then `/to-tickets` and `/implement` as usual. Looping the map straight into `/implement` skips that collapse and throws the linked detail away — go straight to `/implement` only when the effort turned out genuinely small.
 
 ## Codebase health
 
